@@ -236,7 +236,33 @@ a{color:var(--ac)}
 .tr-tile{margin:0!important;font-family:var(--jp);font-size:18px;padding:8px 12px;min-height:44px}.tr-tile.sel{outline:3px solid var(--ac);background:color-mix(in srgb,var(--ac) 16%,var(--card))}.tr-empty{align-self:center}
 .tr-ordbar{display:flex;flex-wrap:wrap;gap:6px}.tr-ordbar .btn:disabled{opacity:.45}
 .tr-pchips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}.tr-pc{min-width:46px;min-height:44px;font-size:18px;margin:0!important}.ex-inline-blank.tr-cur{outline:2px solid var(--ac)}
-@media(max-width:640px){.tr-cats{grid-template-columns:1fr}.trc-row{grid-template-columns:1fr;gap:4px}.trc-row>span{padding-top:0}.tr-bar{grid-template-columns:90px 1fr auto}.tr-bar:has(.btn){grid-template-columns:70px 1fr auto}.tr-bar:has(.btn) .mu{display:none}.tr-kpi{gap:16px}.tr-kpi .big{font-size:24px}}/*@@CSS_TRAIN_END@@*/</style>
+@media(max-width:640px){.tr-cats{grid-template-columns:1fr}.trc-row{grid-template-columns:1fr;gap:4px}.trc-row>span{padding-top:0}.tr-bar{grid-template-columns:90px 1fr auto}.tr-bar:has(.btn){grid-template-columns:70px 1fr auto}.tr-bar:has(.btn) .mu{display:none}.tr-kpi{gap:16px}.tr-kpi .big{font-size:24px}}/*@@CSS_TRAIN_END@@*//* compito scritto */
+.cs-choice{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.cs-choice{grid-template-columns:1fr}}
+.cs-paper{max-width:920px;margin:0 auto}
+.cs-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.cs-timer{font-variant-numeric:tabular-nums;color:var(--mu)}
+.cs-hdr{width:100%;border-collapse:collapse;margin-bottom:14px;background:var(--card);font-size:13px}.cs-hdr td{border:1.5px solid var(--tx);padding:6px 8px;text-align:center}
+.cs-sec{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.cs-sh{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;margin-bottom:8px}.cs-rn{font-weight:800;font-size:18px}.cs-it{font-weight:600}.cs-pt{margin-left:auto;font-weight:700;color:var(--ac)}
+.cs-body{font-size:19px;line-height:2.1}.cs-line{margin:4px 0}.cs-exl{color:var(--mu);font-size:16px}.cs-sub{font-weight:700;font-family:var(--ui);font-size:15px;margin-top:6px}
+.cs-n{font-size:15px;margin-right:1px;color:var(--ac)}.cs-body u{text-underline-offset:4px;text-decoration-thickness:1.5px}
+.cs-grid{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:6px}.cs-cell{white-space:nowrap}
+.cs-in{font:inherit;font-size:18px;width:7.5em;max-width:100%;padding:2px 8px;border:1.5px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}.cs-in.cs-sm{width:3.2em;text-align:center}.cs-in.cs-lg{width:11em}
+.cs-ta{font:inherit;font-size:17px;width:100%;padding:8px 10px;border:1.5px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);line-height:1.6}.cs-ta.cs-big{min-height:200px}
+.cs-sel{font:inherit;font-size:17px;padding:2px 4px;border:1.5px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}
+.cs-in.ok,.cs-ta.ok,.cs-sel.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg))}.cs-in.ko,.cs-ta.ko,.cs-sel.ko{border-color:var(--ko);background:color-mix(in srgb,var(--ko) 10%,var(--bg))}
+.cs-box{display:flex;flex-wrap:wrap;gap:6px 18px;border:1.5px solid var(--tx);padding:6px 14px;margin:6px 0 8px;font-size:18px}.cs-box .cs-used{text-decoration:line-through;color:var(--mu)}.cs-kbox{font-size:22px;letter-spacing:.1em}
+.cs-dl{margin:6px 0}.cs-b{padding-left:1.4em}.cs-exa{color:var(--mu)}.cs-opts{font-size:16px;color:var(--mu)}
+.cs-pic{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;border-top:1px dashed var(--bd);padding:10px 0}.cs-pic:first-child{border-top:0}
+@media(max-width:560px){.cs-pic{grid-template-columns:1fr}}
+.cs-emo{font-size:46px;text-align:center;line-height:1.3;max-width:190px}.cs-emo .mu{font-size:12px;line-height:1.3;font-family:var(--ui)}
+.cs-cal{font-family:var(--ui);font-size:12px;text-align:center}.cs-cal table{border-collapse:collapse;margin:0 auto}.cs-cal th,.cs-cal td{border:1px solid var(--bd);padding:2px 5px;min-width:20px}.cs-cal-h{font-weight:700}.cs-cal .cs-today{outline:2px solid var(--ac);border-radius:50%;font-weight:800}.cs-cal-n{color:var(--mu);margin-top:2px}
+.cs-mail{border:1.5px solid var(--bd);border-radius:10px;overflow:hidden;margin-bottom:8px}.cs-mail-h{background:var(--bg2);padding:6px 10px;font-size:14px;font-family:var(--ui)}.cs-mail-b{padding:8px 12px;font-size:17px;line-height:1.9}
+.cs-fix{font-family:var(--ui);font-size:14px;border-left:3px solid var(--ko);padding:4px 10px;margin:6px 0;background:var(--bg2);border-radius:6px;line-height:1.6}.cs-fix .jp{font-size:16px;font-weight:700}.cs-fix-ov{border-left-color:var(--ok)}.cs-fix .btn{margin-left:6px;padding:2px 8px}
+.cs-comp{font-family:var(--ui);margin-top:10px;font-size:14px}.cs-ck{display:block;margin:6px 0}.cs-model{margin-top:8px;background:var(--bg2);padding:8px 10px;border-radius:8px}.cs-model .jp{font-size:16px;line-height:1.8}
+.cs-res{border-radius:14px;padding:14px 16px;margin-bottom:12px;border:2px solid}.cs-res.cs-pass{border-color:var(--ok)}.cs-res.cs-fail{border-color:var(--ko)}.cs-big-v{font-size:34px;font-weight:800}
+.cs-per{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0;font-size:14px}.cs-hist td,.cs-hist th{padding:4px 6px}td.cs-pass{color:var(--ok);font-weight:700}td.cs-fail{color:var(--ko);font-weight:700}
+.cs-resume{border-color:var(--ac)}
+</style>
 </head><body><div class="app">
 <header class="top"><div class="brand"><div class="logo" aria-hidden="true">語</div><div><div class="brand-title">Impariamo il giapponese</div><div class="brand-sub" id="brand-sub">Volume 1 · studio personale</div></div></div><button class="icon-btn" onclick="th()" title="Tema chiaro / scuro" aria-label="Cambia tema">◐</button></header>
 <nav id="nav" class="tabs" aria-label="Sezioni"></nav>
@@ -4713,6 +4739,471 @@ if(typeof examStart==="function"){const _esTR=examStart;examStart=function(){TR.
 exSetup=trHome;
 // pulizia: gli esercizi generati non vanno registrati tra quelli "già visti" (i dati salvati non devono crescere senza limite)
 try{if(S.exSeen){let d=0;Object.keys(S.exSeen).forEach(k=>{if(k.startsWith("tr|")){delete S.exSeen[k];d++}});if(d)save()}}catch(e){}
+
+// @@MOD_CS_DATA@@
+// ===== COMPITO SCRITTO: banche di esercizi nello stile dell'esame del 1° settembre 2025 =====
+const CSB={
+// I. lettura: {parola|lettura}
+read:[
+ "{今日|きょう}の{天気|てんき}は{雨|あめ}です。",
+ "{読書|どくしょ}が{好き|すき}です。よく本を{買います|かいます}。",
+ "{毎朝|まいあさ}、{駅|えき}まで{歩きます|あるきます}。",
+ "{週末|しゅうまつ}は{映画館|えいがかん}で{映画|えいが}を見ます。",
+ "{図書館|としょかん}で{新聞|しんぶん}を{読みます|よみます}。",
+ "{来週|らいしゅう}、{京都|きょうと}を{旅行します|りょこうします}。",
+ "{母|はは}は{料理|りょうり}が{上手|じょうず}です。",
+ "{兄|あに}は{自転車|じてんしゃ}で大学に{通って|かよって}います。",
+ "{昼|ひる}ご飯は{食堂|しょくどう}で{食べます|たべます}。",
+ "{夏休み|なつやすみ}に{海|うみ}へ{行きました|いきました}。",
+ "{試験|しけん}の前に{漢字|かんじ}を{覚えます|おぼえます}。",
+ "{東京|とうきょう}は{人|ひと}が{多い|おおい}です。",
+ "{毎晩|まいばん}、{音楽|おんがく}を{聞きます|ききます}。",
+ "{妹|いもうと}は{赤い|あかい}{服|ふく}が好きです。",
+ "{病院|びょういん}は{駅|えき}の{近く|ちかく}にあります。",
+ "{午後|ごご}、{会議|かいぎ}が{始まります|はじまります}。",
+ "{日本語|にほんご}の{授業|じゅぎょう}は{九時|くじ}からです。",
+ "{弟|おとうと}は{写真|しゃしん}を見て、{泣きました|なきました}。",
+ "{家族|かぞく}で{温泉|おんせん}に{泊まりました|とまりました}。",
+ "{明日|あした}は{仕事|しごと}が{休み|やすみ}です。",
+ "{黒い|くろい}{車|くるま}を{買いたい|かいたい}です。",
+ "{英語|えいご}で{手紙|てがみ}を{送りました|おくりました}。",
+ "{大阪|おおさか}の{地下鉄|ちかてつ}は{便利|べんり}です。",
+ "{姉|あね}は{病院|びょういん}の{医者|いしゃ}です。",
+ "{教室|きょうしつ}では{静か|しずか}に{話して|はなして}ください。",
+ "{口頭試験|こうとうしけん}は{三時|さんじ}に{終わります|おわります}。",
+ "{秋|あき}の{空|そら}は{青い|あおい}です。",
+ "{肉|にく}より{魚|さかな}の{方|ほう}が好きです。",
+ "{店|みせ}で{新しい|あたらしい}{時計|とけい}を買いました。",
+ "{父|ちち}は{銀行|ぎんこう}で{働いて|はたらいて}います。",
+ "{去年|きょねん}、{初めて|はじめて}{日本|にほん}へ行きました。",
+ "{朝|あさ}ご飯の前に{薬|くすり}を{飲みます|のみます}。"
+],
+// II. scrittura: {hiragana|kanji}
+write:[
+ "{あね|姉}は {えいご|英語}を {べんきょうします|勉強します}。",
+ "{あさ|朝} {えき|駅}まで {はしります|走ります}。",
+ "{ちち|父}は {まいにち|毎日} {しんぶん|新聞}を よみます。",
+ "{はは|母}と {えいが|映画}を {みました|見ました}。",
+ "あした {ともだち|友だち}の {いえ|家}へ {いきます|行きます}。",
+ "{きょう|今日}は {あめ|雨}なので、 {いえ|家}に います。",
+ "{くるま|車}で {がっこう|学校}へ {きます|来ます}。",
+ "{あに|兄}は {びょういん|病院}の {いしゃ|医者}です。",
+ "{ごご|午後} {としょかん|図書館}で {かんじ|漢字}を べんきょうします。",
+ "{ひるごはん|昼ご飯}に {さかな|魚}と {にく|肉}を たべました。",
+ "{はる|春}と {なつ|夏}と {あき|秋}が すきです。",
+ "{あかい|赤い} {はな|花}を {かいました|買いました}。",
+ "{いもうと|妹}は {うた|歌}が {じょうず|上手}です。",
+ "{おとうと|弟}は {やま|山}へ {いきました|行きました}。",
+ "{くじ|九時}に {しごと|仕事}が {はじまります|始まります}。",
+ "{でんしゃ|電車}の {なか|中}で {ほん|本}を よみます。",
+ "{えき|駅}の {まえ|前}に {ぎんこう|銀行}が あります。",
+ "{せんせい|先生}に {てがみ|手紙}を {おくりました|送りました}。",
+ "{なつやすみ|夏休み}に {かぞく|家族}と {りょこうしました|旅行しました}。",
+ "{よる|夜} {おんがく|音楽}を {ききます|聞きます}。",
+ "{しろい|白い} {ふく|服}を {きて|着て}います。",
+ "{あたらしい|新しい} {くるま|車}を {かいたい|買いたい}です。",
+ "{にほんご|日本語}の {しけん|試験}が {おわりました|終わりました}。",
+ "{かわ|川}の {ちかく|近く}を {あるきます|歩きます}。",
+ "{げつようび|月曜日}から {きんようび|金曜日}まで {がっこう|学校}が あります。",
+ "{ちゅうごく|中国}の {ともだち|友だち}が {きました|来ました}。",
+ "{わたし|私}の {いえ|家}は {ひろい|広い}です。",
+ "{まち|町}の {ほんや|本屋}で まんがを {かいました|買いました}。",
+ "{くろい|黒い} {いぬ|犬}が {はしって|走って}います。",
+ "{だいがく|大学}に {がくせい|学生}が {せんにん|千人} います。",
+ "{みぎ|右}に {ぎんこう|銀行}、 {ひだり|左}に ゆうびんきょくが あります。",
+ "{ひがし|東}の {そら|空}が {あかい|赤い}です。",
+ "{ふゆやすみ|冬休み}に {くに|国}へ {かえります|帰ります}。",
+ "{せんしゅう|先週}の {どようび|土曜日}は {あめ|雨}でした。"
+],
+// III-① contrari [parola, contrario (risposte accettate)]
+opp:[["出ます","入ります"],["右","左"],["上","下"],["前","後ろ"],["大きい","小さい"],["古い","新しい"],["多い","少ない"],["男","女"],["父","母"],["東","西"],["南","北"],["行きます","来ます"],["買います","売ります"],["始まります","終わります"],["午前","午後"],["白","黒"],["教えます","習います"],["兄","弟"],["姉","妹"],["高い","安い/低い"],["夏","冬"],["入口","出口"],["朝","夜/晩"],["外","中/内"]],
+// III-② categorie di kanji (tutti tra i kanji da scrivere)
+cat:[["numeri","一二三四五六七八九十百千万"],["stagioni","春夏秋冬"],["colori","赤青白黒"],["famiglia","父母兄弟姉妹"],["punti cardinali","東西南北"],["corpo","手足目口"],["momenti del giorno","朝昼夜"],["tempo atmosferico","雨風空天"],["posizioni","上下前後右左"],["natura","山川海花"],["animali","犬鳥魚"],["cibo","肉飯"],["verbi di movimento","行来帰走歩"],["persone","男女人子"],["scuola","学校教習"],["veicoli e trasporti","車電駅"],["malattia","病医院"]],
+// IV. parole da un riquadro: s = frase, a = parola, x = parole del riquadro che andrebbero bene anche loro (non vanno nel riquadro insieme)
+word:[
+ {s:"わたしは（　）です。中国人ではありません。",a:"日本人",x:["イタリア人"]},
+ {s:"去年、パリに３（　）行きました。",a:"回",x:[]},
+ {s:"漢字を毎日紙に書いて（　）。",a:"覚えます",x:["習います"]},
+ {s:"たばこは体に（　）です。",a:"悪い",x:[]},
+ {s:"毎晩、十一（　）に寝ます。",a:"時",x:[]},
+ {s:"このかばんは本がたくさん入っていて、とても（　）です。",a:"重い",x:["高い"]},
+ {s:"忙しいので、昼ご飯はよく（　）します。",a:"外食",x:[]},
+ {s:"毎週土曜日に、先生にピアノを（　）。",a:"習います",x:["覚えます"]},
+ {s:"りんごを五（　）ください。",a:"つ",x:[]},
+ {s:"図書館で本を三（　）借りました。",a:"冊",x:[]},
+ {s:"郵便局で切手を十（　）買いました。",a:"枚",x:[]},
+ {s:"きのう、ビールを二（　）飲みました。",a:"本",x:[]},
+ {s:"日曜日は大学が（　）です。",a:"休み",x:[]},
+ {s:"雨の日は、駅まで（　）で行きます。",a:"タクシー",x:["自転車"]},
+ {s:"私の（　）は読書と料理です。",a:"趣味",x:[]},
+ {s:"頭が痛いので、（　）を飲みました。",a:"薬",x:[]},
+ {s:"父の（　）は三月十日です。",a:"誕生日",x:["試験","休み"]},
+ {s:"この店のケーキはとても（　）です。",a:"おいしい",x:["高い","有名"]},
+ {s:"明日は大事な（　）があるので、今晩は勉強します。",a:"試験",x:[]},
+ {s:"レストランに電話をして、席を（　）。",a:"予約します",x:[]},
+ {s:"冬の北海道はとても（　）です。",a:"寒い",x:[]},
+ {s:"駅から大学まで、歩いて十五（　）です。",a:"分",x:[]},
+ {s:"電車の中では、携帯電話で（　）をしないでください。",a:"電話",x:[]},
+ {s:"雨が降っているので、（　）を持って行きます。",a:"かさ",x:[]}
+],
+// V. aggettivi da coniugare
+adj:[
+ {s:"さくらレストランは（　）。",w:"高い",a:["高いです"],x:"*"},
+ {s:"このジュースは（　）、おいしいです。",w:"冷たい",a:["冷たくて"],x:["高い","安い"]},
+ {s:"昨日はあまり（　）。",w:"暑い",a:["暑くありませんでした","暑くなかったです"],x:["寒い","楽しい","おもしろい"]},
+ {s:"黒澤は（　）映画監督です。",w:"有名",a:["有名な"],x:["親切","元気","いい"]},
+ {s:"この花の色、とても（　）ですね。",w:"きれい",a:["きれい"],x:["いい"]},
+ {s:"田中さんはいつも（　）人です。",w:"親切",a:["親切な"],x:["元気","有名","きれい","静か","楽しい","おもしろい","いい"]},
+ {s:"この部屋は（　）、広いです。",w:"静か",a:["静かで"],x:["きれい","便利","古い","暑い","寒い","高い","安い"]},
+ {s:"昨日の試験はとても（　）です。",w:"むずかしい",a:["むずかしかった"],x:["長い","楽しい","おもしろい","いい"]},
+ {s:"このかばんは（　）、持って行くのがたいへんです。",w:"重い",a:["重くて"],x:[]},
+ {s:"先週の旅行はとても（　）です。",w:"楽しい",a:["楽しかった"],x:["おもしろい","いい","長い","暑い","寒い"]},
+ {s:"去年の冬はあまり（　）。",w:"寒い",a:["寒くありませんでした","寒くなかったです"],x:["暑い","長い","楽しい","おもしろい"]},
+ {s:"このレストランは（　）、おいしいです。",w:"安い",a:["安くて"],x:["高い","有名","きれい","静か","便利","古い"]},
+ {s:"この映画はあまり（　）。",w:"おもしろい",a:["おもしろくありませんでした","おもしろくなかったです","おもしろくありません","おもしろくないです"],x:["有名","長い","楽しい","いい"]},
+ {s:"昨日はあまり天気が（　）。",w:"いい",a:["よくありませんでした","よくなかったです"],x:[]},
+ {s:"京都は（　）町です。",w:"きれい",a:["きれいな"],x:["静か","有名","にぎやか","便利","古い","楽しい","いい","おもしろい"]},
+ {s:"この本は（　）、高いです。",w:"古い",a:["古くて"],x:["有名","重い","おもしろい"]},
+ {s:"この辞書はとても（　）。いつも使っています。",w:"便利",a:["便利です"],x:["高い","安い","重い","古い","いい"]},
+ {s:"森さんは（　）、まじめな学生です。",w:"元気",a:["元気で"],x:["親切","静か","きれい","おもしろい","楽しい"]},
+ {s:"あの店はいつも人が多くて、（　）です。",w:"にぎやか",a:["にぎやか"],x:["有名"]},
+ {s:"日本の夏はイタリアの夏より（　）です。",w:"長い",a:["長い"],x:["暑い","いい","楽しい"]}
+],
+// VI. completare il dialogo: re = espressione regolare della risposta (dopo la normalizzazione), m = risposte modello
+dia:[
+ {a:"今晩、何をしますか。",b:"（　）から、食事をします。",re:"(て|で)$",m:["宿題をして","映画を見て","シャワーを浴びて"],g:"～てから: prima… poi"},
+ {a:"日本文学の試験は九月だけですか。",b:"いいえ。九月に（　）もいいです。一月もできますよ。",re:"(受け|うけ|し)なくて$",m:["受けなくて"],g:"～なくてもいいです: non è necessario"},
+ {a:"昨日、何をしましたか。",b:"（　）しませんでした。家にいました。",re:"^(何|なに)も$",m:["何も"],g:"何も + negativo: niente"},
+ {a:"ここは病院です。けいたい電話を（　）ください。",b:"はい、わかりました。",re:"(使わ|つかわ|かけ)ないで$",m:["使わないで"],g:"～ないでください: per favore non…"},
+ {a:"口頭試験が心配です。",b:"きっとうまく（　）よ。",re:"^(いきます|行きます|できます)$",m:["いきます"],g:"うまくいきます: andrà bene"},
+ {a:"このペンを（　）いいですか。",b:"ええ、どうぞ。",re:"(使って|つかって|借りて|かりて)も$",m:["使っても"],g:"～てもいいですか: posso…?"},
+ {a:"日本へ行ったことがありますか。",b:"いいえ、まだ（　）ありません。",re:"(行った|いった)ことが$",m:["行ったことが"],g:"～たことがあります: esperienza"},
+ {a:"熱がありますね。",b:"今日は早く（　）方がいいですよ。",re:"(寝た|ねた|帰った|かえった|休んだ|やすんだ)$",m:["寝た","帰った"],g:"～た方がいいです: faresti meglio a…"},
+ {a:"週末は何をしましたか。",b:"本を（　）、映画を見たりしました。",re:"(だ|た|っ)り$",m:["読んだり"],g:"～たり～たりします: elenco di azioni"},
+ {a:"森さんは今、どこですか。",b:"図書館で（　）います。",re:"(て|で)$",m:["勉強して","本を読んで"],g:"～ています: azione in corso"},
+ {a:"車を（　）ことができますか。",b:"はい、できます。",re:"(運転する|うんてんする)$",m:["運転する"],g:"forma del dizionario + ことができます"},
+ {a:"寝る（　）、何をしますか。",b:"シャワーを浴びます。",re:"^(前に|まえに)$",m:["前に"],g:"forma del dizionario + 前に: prima di…"},
+ {a:"授業の（　）、いっしょに食事をしませんか。",b:"いいですね。",re:"^(後で|あとで|後に|あとに)$",m:["後で"],g:"Nの後で: dopo…"},
+ {a:"将来、何になりたいですか。",b:"（　）なりたいです。",re:"に$",m:["先生に","医者に"],g:"Nになります: diventare"},
+ {a:"明日も来ますか。",b:"いいえ、明日は（　）いいです。",re:"(来|こ)なくても$",m:["来なくても"],g:"～なくてもいいです"},
+ {a:"デパートへ何をしに行きますか。",b:"くつを（　）行きます。",re:"(い|き|び|み|り|し|ち|に|ぎ|べ|え|け|せ|て|ね|め|れ)に$",m:["買いに"],g:"radice in -ます + に行きます: andare a…"},
+ {a:"この漢字の意味がわかりません。",b:"じゃ、辞書で（　）ください。",re:"(調べて|しらべて)$",m:["調べて"],g:"～てください"},
+ {a:"もう昼ご飯を食べましたか。",b:"いいえ、（　）です。",re:"^まだ$",m:["まだ"],g:"もう / まだ"},
+ {a:"日本料理と中華料理とどちらが好きですか。",b:"日本料理の（　）好きです。",re:"^(方が|ほうが)$",m:["方が"],g:"Nの方が: è più…"},
+ {a:"何か飲みたいですか。",b:"ええ、冷たい物が（　）です。",re:"^(飲みたい|のみたい)$",m:["飲みたい"],g:"～たいです: voglio…"},
+ {a:"ここでたばこを吸ってもいいですか。",b:"すみません、ここでは（　）ください。",re:"(吸わ|すわ)ないで$",m:["吸わないで"],g:"～ないでください"},
+ {a:"夏休みに何をしたいですか。",b:"日本へ行って、着物を（　）みたいです。",re:"(着て|きて)$",m:["着て"],g:"～てみます: provare a…"},
+ {a:"ミラさんはどこですか。",b:"もう家に（　）しまいました。",re:"(帰って|かえって)$",m:["帰って"],g:"～てしまいます: (purtroppo) già fatto"},
+ {a:"どうして昨日休みましたか。",b:"かぜを（　）からです。",re:"^(ひいた|引いた)$",m:["ひいた"],g:"～から: perché"}
+],
+// VII. particelle: [p] = particella, [×] = nessuna, [に/へ] = alternative
+part:[
+ "試験[の]予約[は/が]オンライン[で]できます。",
+ "一人[で]日本文化会館[へ/に]展覧会[を]見[に]行きます。",
+ "毎朝[×]七時[に]起きて、シャワー[を]浴びます。",
+ "昨日[×]友だち[と]デパート[で]服[を]買いました。",
+ "東京[は]ローマ[より]人[が]多いです。",
+ "私[は]日本料理[の]中[で]すし[が]一番好きです。",
+ "来週[×]京都[へ/に]友だち[に]会い[に]行きます。",
+ "図書館[で]本[を]借りて、家[で]読みます。",
+ "夏休み[に]家族[と]日本[へ/に]旅行しました。",
+ "教室[に]学生[が]三人います。",
+ "つくえ[の]上[に]ノート[や]ペン[が]あります。",
+ "授業[は]九時[から]十二時[まで]です。",
+ "母[に]手紙[を]メール[で]送りました。",
+ "寝る前[に]日記[を]書きます。",
+ "森さん[は]英語[が]上手です。",
+ "毎週[×]土曜日[に]ピアノ[を]習っています。",
+ "試験[の]後[で]みんな[で]食事[を]しました。",
+ "日本[の]夏[は]イタリア[の]夏[ほど]長くありません。",
+ "この町[は]前[より]静か[に]なりました。",
+ "あした[×]ミラさん[と]いっしょ[に]映画[を]見ます。",
+ "奈良[は]お寺[で]有名です。",
+ "京都[から]大阪[まで]電車[で]三十分かかります。",
+ "毎日[×]自転車[で]大学[に]通っています。",
+ "ここ[で]たばこ[を]吸わないでください。",
+ "姉[は]銀行[で]働いています。",
+ "駅[の]前[で]田中さん[を]待ちました。"
+],
+// VIII. interrogativi
+qw:[
+ {q:"（　）しますか。",b:"サッカーをします。",a:"何を"},
+ {q:"図書館は（　）ですか。",b:"３階です。",a:"どこ"},
+ {q:"日本料理の中で（　）一番好きですか。",b:"すしです。",a:"何が"},
+ {q:"日本文学の授業は（　）ありますか。",b:"203教室です。",a:"どこで"},
+ {q:"ABCスーパーと、市場と（　）近いですか。",b:"市場です。",a:"どちらが"},
+ {q:"誕生日は（　）ですか。",b:"五月二十日です。",a:"いつ"},
+ {q:"りんごを（　）買いましたか。",b:"三つ買いました。",a:"いくつ"},
+ {q:"京都は（　）町ですか。",b:"古くて、きれいな町です。",a:"どんな"},
+ {q:"あの人は（　）ですか。",b:"田中さんです。",a:"だれ"},
+ {q:"駅まで（　）かかりますか。",b:"歩いて十分ぐらいです。",a:"どのくらい"},
+ {q:"この本は（　）ですか。",b:"二千円です。",a:"いくら"},
+ {q:"毎朝（　）に起きますか。",b:"七時に起きます。",a:"何時"},
+ {q:"（　）昨日休みましたか。",b:"熱があったからです。",a:"どうして"},
+ {q:"日曜日は（　）行きましたか。",b:"公園へ行きました。",a:"どこへ/どこに"},
+ {q:"季節の中で（　）一番好きですか。",b:"秋です。",a:"いつが"},
+ {q:"週末は（　）映画を見ましたか。",b:"姉と見ました。",a:"だれと"},
+ {q:"大学へ（　）来ますか。",b:"バスで来ます。",a:"何で"},
+ {q:"ご家族は（　）ですか。",b:"四人です。",a:"何人"},
+ {q:"これは（　）かばんですか。",b:"ミラさんのです。",a:"だれの"},
+ {q:"そのかばんは（　）色ですか。",b:"黒です。",a:"何"}
+],
+// IX. dialoghi con verbi da un riquadro: [n|risposte] ; il primo spazio è l'esempio. d = distrattori
+vb:[
+ {box:[["します","します"],["わかります","わかります"],["着ます","きます"],["知ります","しります"],["行きます","いきます"],["調べます","しらべます"],["聞きます","ききます"],["買います","かいます"],["食べます","たべます"],["あります","あります"],["出かけます","でかけます"]],
+  lines:["A：休みは 何を（例:します）か。","B：まだ（わかりません）。でも、昨日は 友だちと（出かけました）。","A：へえ、どこに？","B：日本マーケットです。日本マーケットを（知って）いますか。","A：はい。友だちから（聞いた）ことがあります。","　　日本の物を（買った）り、日本料理を（食べた）りしました。","B：はい、きもの売り場で、初めて日本のきものを（着て）みました。今度、Aさんも一緒に（行きません/行きましょう）か。","A：いいですね。"]},
+ {box:[["します","します"],["行きます","いきます"],["泊まります","とまります"],["見ます","みます"],["買います","かいます"],["知ります","しります"],["食べます","たべます"],["出かけます","でかけます"],["書きます","かきます"],["寝ます","ねます"]],
+  lines:["A：週末は 何を（例:しました）か。","B：京都へ（行きました）。友だちの家に（泊まって）、お寺を（見た）り、おみやげを（買った）りしました。","A：いいですね。京都はよく（知って）いますが、京都の料理はまだ（食べた）ことがありません。","B：じゃ、今度 いっしょに 京都へ（出かけ）ましょう。"]},
+ {box:[["します","します"],["出ます","でます"],["飲みます","のみます"],["受けます","うけます"],["帰ります","かえります"],["休みます","やすみます"],["あります","あります"],["勉強します","べんきょうします"],["住みます","すみます"],["着ます","きます"]],
+  lines:["A：顔色が悪いですね。どう（例:しました）か。","B：昨日から 熱が（出て）、頭も痛いです。","A：それはいけませんね。薬を（飲んだ）方がいいですよ。","　　今日は 授業を（受けなくて）もいいですから、早く家に（帰って）、ゆっくり（休んで）ください。","B：はい。でも、明日は 試験が（ある）ので、少し（勉強し）たいです。"]},
+ {box:[["します","します"],["書きます","かきます"],["わかります","わかります"],["調べます","しらべます"],["持ちます","もちます"],["使います","つかいます"],["終わります","おわります"],["飲みます","のみます"],["売ります","うります"],["歩きます","あるきます"]],
+  lines:["A：何を（例:して）いますか。","B：レポートを（書いて）います。でも、この漢字の意味が（わかりません）。","A：辞書で（調べた）方がいいですよ。","B：辞書を（持って）いません。","A：じゃ、私のを（使って）ください。","B：ありがとう。レポートが（終わった）後で、いっしょに コーヒーを（飲みません/飲みましょう）か。"]},
+ {box:[["します","します"],["住みます","すみます"],["習います","ならいます"],["います","います"],["会います","あいます"],["買います","かいます"],["予約します","よやくします"],["探します","さがします"],["書きます","かきます"],["開きます","あきます"]],
+  lines:["A：夏休みに 何を（例:します）か。","B：日本に（住んで）みたいです。日本の大学で 日本語を（習い）たいです。","A：すごいですね。日本に 友だちが（います）か。","B：はい、大阪に一人います。去年、ローマで（会った）ことがあります。","A：飛行機のチケットは もう（買いました）か。","B：いいえ、まだ（予約して）いません。","A：安いチケットを 早く（探した）方がいいですよ。"]}
+],
+// X. conversazioni con immagine (la prima è sempre il calendario)
+pic:[
+ {e:"👩‍🍳🍳",d:"La mamma sta cucinando.",lines:["A：お母さんは いますか。","B：はい、今、母は（　）います。","A：よんで くださいませんか。","B：はい、わかりました。"],re:"(料理|りょうり|ご飯|ごはん|晩ご飯|ばんごはん)を?(作って|つくって|して)$",m:["料理を作って"]},
+ {e:"🚬🙋",d:"Una persona chiede se può fumare.",lines:["A：すみません。（　）いいですか。","B：ええ、どうぞ。"],re:"(たばこ|タバコ)を?(吸って|すって)も$",m:["たばこを吸っても"]},
+ {e:"🪧 案内 ❓",d:"Una persona non capisce il cartello 案内.",lines:["A：すみません、この漢字が わかりません。意味を（　）。","B：はい。「インフォメーション」ですよ。"],re:"(教えて|おしえて)(ください|くださいませんか|くれませんか)?$",m:["教えてください"]},
+ {e:"🌧️☂️",d:"Fuori piove.",lines:["A：外は（　）いますか。","B：はい。かさを 持って行った方が いいですよ。"],re:"(雨|あめ)が?(降って|ふって)$",m:["雨が降って"]},
+ {e:"🤒🛏️",d:"Mira è a letto con la febbre.",lines:["A：ミラさんは 今日 来ませんか。","B：ええ、（　）、休んでいます。"],re:"(熱|ねつ)が(あって|出て|でて)$|(かぜ|風邪)を(ひいて|引いて)$",m:["熱があって","かぜをひいて"]},
+ {e:"📚🧑‍🎓",d:"Tanaka studia in biblioteca.",lines:["A：田中さんは どこに いますか。","B：図書館で（　）います。"],re:"(勉強して|べんきょうして|読んで|よんで)$",m:["勉強して","本を読んで"]},
+ {e:"🚭🚬",d:"Qualcuno fuma dove è vietato.",lines:["A：すみません、ここで（　）ください。","B：あ、すみません。"],re:"(吸わ|すわ)ないで$",m:["たばこを吸わないで"]},
+ {e:"🚗👨",d:"Mori guida la macchina.",lines:["A：森さんは 車を（　）ことが できますか。","B：はい、できます。毎日 運転します。"],re:"(運転する|うんてんする)$",m:["運転する"]},
+ {e:"🎤🎶",d:"Mira sta cantando.",lines:["A：ミラさんは 何を して いますか。","B：（　）います。"],re:"(歌|うた)を?(歌って|うたって)$",m:["歌を歌って"]},
+ {e:"🏃‍♂️🌳",d:"Ken corre al parco ogni mattina.",lines:["A：ケンさんは 毎朝 何を しますか。","B：公園を（　）。"],re:"(走ります|はしります|走っています|はしっています)$",m:["走ります"]},
+ {e:"🍺🚗",d:"Un amico vuole bere ma deve guidare.",lines:["A：ビールを 飲んでも いいですか。","B：いいえ。車を運転しますから、（　）方がいいですよ。"],re:"(飲ま|のま)ない$",m:["飲まない"]},
+ {e:"📞☎️",d:"Il padre è al telefono.",lines:["A：お父さんは いますか。","B：すみません、父は 今（　）います。"],re:"(電話を?(して|かけて)|でんわを?(して|かけて))$",m:["電話をして"]}
+],
+// XI. riordino: pre + 4 pezzi nell'ordine giusto + post; alt = altri ordini corretti (indici)
+ord:[
+ {pre:"",c:["あの","男の","人は","日本人"],post:"です。"},
+ {pre:"",c:["公園の","中","に","美術館"],post:"が あります。"},
+ {pre:"日本の",c:["夏休みは","イタリアの","ほど","長く"],post:"ありません。"},
+ {pre:"千春さんは",c:["写真を","見て","泣いて","しまい"],post:"ました。"},
+ {pre:"つくえの",c:["上","に","辞書","が"],post:"あります。"},
+ {pre:"森さんは",c:["ミラさん","より","日本語が","上手"],post:"です。",alt:[[2,0,1,3]]},
+ {pre:"寝る",c:["前","に","シャワーを","浴びます"],post:"。"},
+ {pre:"図書館へ",c:["本","を","借り","に"],post:"行きます。"},
+ {pre:"この",c:["町","は","前より","静かに"],post:"なりました。"},
+ {pre:"日本へ",c:["行った","こと","が","あります"],post:"か。"},
+ {pre:"ここで",c:["たばこ","を","吸わない","で"],post:"ください。"},
+ {pre:"授業の",c:["後","で","友だちと","食事を"],post:"しました。",alt:[[0,1,3,2]]},
+ {pre:"私の",c:["趣味","は","映画を","見ること"],post:"です。"},
+ {pre:"京都で",c:["お寺を","見たり","買い物を","したり"],post:"しました。",alt:[[2,3,0,1]]},
+ {pre:"毎日",c:["日本語の","勉強を","して","います"],post:"。"},
+ {pre:"東京は",c:["京都","より","人が","多い"],post:"です。",alt:[[2,0,1,3]]},
+ {pre:"このレストランは",c:["安くて","おいしい","ので","人気が"],post:"あります。"},
+ {pre:"明日は",c:["試験","が","ある","ので"],post:"、早く寝ます。"},
+ {pre:"一年で",c:["いつ","が","一番","好き"],post:"ですか。"},
+ {pre:"日本語が",c:["上手","に","なり","たい"],post:"です。"},
+ {pre:"先生に",c:["漢字の","意味を","聞いて","みました"],post:"。"},
+ {pre:"このペンを",c:["使って","も","いい","です"],post:"か。"},
+ {pre:"千春さんは",c:["英語を","話す","ことが","できます"],post:"。"},
+ {pre:"雨が",c:["降って","いる","から","かさを"],post:"持って行きます。"},
+ {pre:"駅の",c:["前","で","友だちを","待ちました"],post:"。"}
+],
+// XII-XIII. lettura (mail) + composizione
+mail:[
+ {from:"ひろし",to:"ルカ",subj:"お元気ですか",text:"ルカさん、お久しぶりです。毎日暑いですね。\n夏休みは何をしましたか。僕は大阪EXPOのイタリア館でアルバイトをしました。イタリア館は、有名な物がいろいろあって、人気が一番ありました。6月1日から2か月アルバイトをしました。そのあと、おきなわに旅行をしました。ルカさんも、おきなわに行ってみてください。いい所ですよ！ルカさんは、いつ、日本に来ますか。会いましょう！\nひろし",
+  ex:["ルカさんは 誰ですか。","ひろしさんの 友だちです。"],
+  qs:[["ひろしさんは 夏休みに 何を しましたか。",[["アルバイト"],["イタリア館","EXPO","エキスポ"]],"大阪EXPOのイタリア館でアルバイトをしました。"],
+   ["どうして、イタリア館は 人気が ありますか。",[["有名な物","有名なもの","ゆうめいなもの","有名な物が","有名"]],"有名な物がいろいろあるからです。"],
+   ["ひろしさんは いつから いつまで アルバイトを しましたか。",[["6月1日","六月一日","ろくがつついたち"],["2か月","二か月","8月1日","八月一日","7月31日","七月三十一日","8月","八月"]],"6月1日から2か月(8月1日まで)しました。"],
+   ["ひろしさんは、アルバイトが 終わってから、何を しましたか。",[["おきなわ","沖縄"],["旅行","りょこう"]],"おきなわに旅行をしました。"]],
+  comp:{me:"ルカ",it:"Tu sei Luca. Rispondi alla mail di Hiroshi.",model:"ひろしさん、お久しぶりです。メール、ありがとうございました。私は夏休みにローマで日本語を勉強しました。毎日暑かったですが、楽しかったです。来年の春、日本へ行きます。おきなわにも行ってみたいです。日本で会いましょう！ ルカ",chk:["Saluto iniziale (お久しぶりです／こんにちは) e ringraziamento per la mail","Racconti che cosa hai fatto tu (al passato: ～ました)","Rispondi alla domanda: quando vai in Giappone","Reagisci al consiglio o all’invito (おきなわ, incontrarsi)","Forma cortese です／ます corretta e chiusura con la firma"]}},
+ {from:"ミラ",to:"ケン",subj:"京都から",text:"ケンさん、こんにちは。お元気ですか。\n私は先月から京都に住んでいます。毎朝、自転車で大学に通っています。京都は古いお寺がたくさんあって、とてもきれいな町です。でも、夏は東京より暑いです。週末は友だちとお寺を見たり、おいしい物を食べたりしています。\n来月、大学で日本文化のイベントがあります。ケンさんも来ませんか。いっしょに着物を着てみましょう！\nミラ",
+  ex:["ミラさんは どこに 住んでいますか。","京都に 住んでいます。"],
+  qs:[["ミラさんは いつから 京都に 住んでいますか。",[["先月","せんげつ"]],"先月から住んでいます。"],
+   ["ミラさんは 何で 大学に 通っていますか。",[["自転車","じてんしゃ"]],"自転車で通っています。"],
+   ["京都の 夏は どうですか。",[["暑い","あつい"]],"東京より暑いです。"],
+   ["ミラさんは 週末に 何を していますか。",[["お寺","おてら","食べ","たべ"]],"友だちとお寺を見たり、おいしい物を食べたりしています。"]],
+  comp:{me:"ケン",it:"Tu sei Ken. Rispondi alla mail di Mira: di’ se vai all’evento e che cosa vuoi fare.",model:"ミラさん、こんにちは。メール、ありがとう。京都はきれいな町ですね。私は今、東京で毎日アルバイトをしています。来月のイベントにぜひ行きたいです。着物を着てみたいです。それから、いっしょにお寺も見ましょう。楽しみにしています。 ケン",chk:["Saluto iniziale e ringraziamento","Racconti qualcosa di te (lavoro, studio, città)","Rispondi all’invito all’evento (ci vai o no)","Dici che cosa vuoi fare (～たいです／～ましょう)","Forma cortese です／ます corretta e firma"]}},
+ {from:"たけし",to:"マリア",subj:"イタリア旅行",text:"マリアさん、お元気ですか。\n来月、イタリアへ旅行に行きます！初めてのヨーロッパ旅行です。ローマに三日、フィレンツェに二日泊まります。ローマでは古い建物を見たいです。フィレンツェでは美術館に行きたいです。\nでも、イタリア語が全然わかりません。イタリアの人は英語がわかりますか。それから、ローマのおいしいレストランを教えてください。\nローマで会いましょう！\nたけし",
+  ex:["たけしさんは どこへ 旅行に 行きますか。","イタリアへ 行きます。"],
+  qs:[["たけしさんは いつ イタリアへ 行きますか。",[["来月","らいげつ"]],"来月行きます。"],
+   ["たけしさんは ローマに 何日 泊まりますか。",[["三日","3日","みっか"]],"三日泊まります。"],
+   ["たけしさんは フィレンツェで 何を したいですか。",[["美術館","びじゅつかん"]],"美術館に行きたいです。"],
+   ["たけしさんは 何が わかりませんか。",[["イタリア語","いたりあご"]],"イタリア語がわかりません。"]],
+  comp:{me:"マリア",it:"Tu sei Maria. Rispondi a Takeshi: rispondi alla domanda sull’inglese e consiglia un ristorante.",model:"たけしさん、お元気ですか。メール、ありがとうございました。イタリアの若い人は英語が少しわかりますよ。ローマの駅の近くに「ダ・マリオ」というレストランがあります。パスタがとてもおいしいです。ローマでいっしょに食事をしましょう。 マリア",chk:["Saluto iniziale e ringraziamento","Rispondi alla domanda sull’inglese","Consigli un ristorante e dici perché (～くて／～ので)","Proponi di incontrarvi (～ましょう)","Forma cortese です／ます corretta e firma"]}},
+ {from:"ゆき",to:"ルカ",subj:"春休み",text:"ルカさん、こんにちは。\n先週、大学の試験が終わりました。日本文学の試験はとてもむずかしかったですが、口頭試験はうまくいきました。\n今は春休みです。毎日、駅の近くの喫茶店でアルバイトをしています。朝九時から午後三時までです。アルバイトの後で、図書館で本を読んだり、公園を散歩したりしています。\n来週の土曜日、友だちとカラオケに行きます。ルカさんも日本の歌を歌ってみませんか。\nゆき",
+  ex:["ゆきさんの 大学の 試験は いつ 終わりましたか。","先週 終わりました。"],
+  qs:[["日本文学の 試験は どうでしたか。",[["むずかしかった","難しかった"]],"とてもむずかしかったです。"],
+   ["ゆきさんは どこで アルバイトを していますか。",[["喫茶店","きっさてん"]],"駅の近くの喫茶店でしています。"],
+   ["アルバイトは 何時から 何時までですか。",[["九時","9時","くじ"],["三時","3時","さんじ"]],"朝九時から午後三時までです。"],
+   ["ゆきさんは 来週の 土曜日に 何を しますか。",[["カラオケ"]],"友だちとカラオケに行きます。"]],
+  comp:{me:"ルカ",it:"Tu sei Luca. Rispondi a Yuki: racconta i tuoi esami e rispondi all’invito al karaoke.",model:"ゆきさん、こんにちは。メール、ありがとう。私も先週、日本語の試験がありました。筆記試験はむずかしかったですが、口頭試験はうまくいきました。カラオケはまだ行ったことがありません。日本の歌を歌ってみたいです。土曜日、いっしょに行きましょう。 ルカ",chk:["Saluto iniziale e ringraziamento","Racconti i tuoi esami (al passato, con aggettivi: ～かったです)","Rispondi all’invito al karaoke","Usi almeno una forma del libro: ～たことがあります／～てみたいです","Forma cortese です／ます corretta e firma"]}},
+ {from:"山田はなこ",to:"アンナ",subj:"東京から",text:"アンナさん、お元気ですか。\n東京はもう寒くなりました。アンナさんがイタリアへ帰ってから、もう半年ですね。\n先月、息子のたろうが大学に入りました。たろうは大学でイタリア語を勉強しています。来年の夏、イタリアへ行きたいと言っています。その時、アンナさんの町に行ってもいいですか。\nみんな元気です。写真を送りますね。\n山田はなこ",
+  ex:["このメールを 書いた人は だれですか。","山田はなこさんです。"],
+  qs:[["今、東京の 天気は どうですか。",[["寒","さむ"]],"もう寒くなりました。"],
+   ["アンナさんが イタリアへ 帰ってから、どのくらいですか。",[["半年","はんとし","6か月","六か月"]],"もう半年です。"],
+   ["たろうさんは 大学で 何を 勉強していますか。",[["イタリア語","いたりあご"]],"イタリア語を勉強しています。"],
+   ["たろうさんは いつ イタリアへ 行きたいですか。",[["来年","らいねん"],["夏","なつ"]],"来年の夏、行きたいです。"]],
+  comp:{me:"アンナ",it:"Tu sei Anna. Rispondi alla signora Yamada: rispondi alla domanda su Taro e racconta qualcosa della tua città.",model:"はなこさん、お元気ですか。メール、ありがとうございました。イタリアはまだあまり寒くありません。たろうさんが大学に入りましたね。おめでとうございます。来年の夏、ぜひ私の町に来てください。私の町は小さいですが、古くてきれいな町です。いっしょに海へ行きましょう。 アンナ",chk:["Saluto iniziale e ringraziamento","Rispondi alla domanda: Taro può venire nella tua città?","Descrivi la tua città con almeno due aggettivi (～くて／～で)","Fai una proposta o un invito (～ましょう／～てください)","Forma cortese です／ます corretta e firma"]}}
+]
+};
+// esempi fissi del compito originale (sezioni I e II)
+const CS_EX={read:"例）①ご飯を②食べます。　① ごはん　② たべます",write:"例）①だいがくへ ②いきます。　① 大学　② 行きます"};
+
+// @@MOD_CS@@
+// ===== COMPITO SCRITTO (stile esame universitario, 13 esercizi) =====
+const CS_CIRC="①②③④⑤⑥⑦⑧⑨⑩⑪⑫";
+function csRng(seed){let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function csShuf(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function csSample(a,n,r){return csShuf(a,r).slice(0,n)}
+const CS_M=["いちがつ","にがつ","さんがつ","しがつ","ごがつ","ろくがつ","しちがつ","はちがつ","くがつ","じゅうがつ","じゅういちがつ","じゅうにがつ"];
+const CS_D=["","ついたち","ふつか","みっか","よっか","いつか","むいか","なのか","ようか","ここのか","とおか","じゅういちにち","じゅうににち","じゅうさんにち","じゅうよっか","じゅうごにち","じゅうろくにち","じゅうしちにち","じゅうはちにち","じゅうくにち","はつか","にじゅういちにち","にじゅうににち","にじゅうさんにち","にじゅうよっか","にじゅうごにち","にじゅうろくにち","にじゅうしちにち","にじゅうはちにち","にじゅうくにち","さんじゅうにち","さんじゅういちにち"];
+const CS_MIT=["GENNAIO","FEBBRAIO","MARZO","APRILE","MAGGIO","GIUGNO","LUGLIO","AGOSTO","SETTEMBRE","OTTOBRE","NOVEMBRE","DICEMBRE"];
+function csNz(v){return String(v==null?"":v).replace(/[Ａ-Ｚａ-ｚ０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[\s　。、．，.,!！?？「」『』（）()]/g,"")}
+function csNzP(v){const s=csNz(v);return /^(×|x|X|✕|✖|なし|-|ー|0)$/.test(s)?"×":s}
+// ---- costruzione delle sezioni (comune al compito originale e a quelli generati) ----
+function csNew(title,sub){return{title,sub,secs:[],B:{}}}
+function csBlank(E,id,spec){E.B[id]=Object.assign({pts:1},spec);return`{{${id}}}`}
+function csAddI(E,sents){let k=0;const lines=sents.map((s,i)=>`${i+1}）`+s.replace(/\{([^|}]+)\|([^}]+)\}/g,(m,w,r)=>{const c=CS_CIRC[k++];csBlank(E,"I"+k,{t:"ex",acc:[r],pts:.5,model:r,lbl:c+" "+w});return`<span class="cs-n">${c}</span><u>${w}</u>`}));
+ const grid=Array.from({length:k},(_,i)=>`<label class="cs-cell">${CS_CIRC[i]} {{I${i+1}}}</label>`).join("");
+ E.secs.push({n:"I",it:"Scrivi in hiragana la lettura delle parole sottolineate.",ex:CS_EX.read,html:lines.map(l=>`<div class="cs-line">${l}</div>`).join("")+`<div class="cs-grid">${grid}</div>`})}
+function csAddII(E,sents){let k=0;const lines=sents.map((s,i)=>`${i+1}）`+s.replace(/\{([^|}]+)\|([^}]+)\}/g,(m,r,w)=>{const c=CS_CIRC[k++];csBlank(E,"II"+k,{t:"ex",acc:w.split("/"),pts:.5,model:w.split("/")[0],lbl:c+" "+r});return`<span class="cs-n">${c}</span><u>${r}</u>`}));
+ const grid=Array.from({length:k},(_,i)=>`<label class="cs-cell">${CS_CIRC[i]} {{II${i+1}}}</label>`).join("");
+ E.secs.push({n:"II",it:"Scrivi in kanji le parole sottolineate.",ex:CS_EX.write,html:lines.map(l=>`<div class="cs-line">${l}</div>`).join("")+`<div class="cs-grid">${grid}</div>`})}
+function csAddIII(E,pairs,grp){const p=pairs.map(([w,a],i)=>`<span class="cs-cell">${i+1}）${w} ⇔（ ${csBlank(E,"III"+(i+1),{t:"ex",acc:a.split("/"),pts:.5,model:a.split("/")[0],lbl:w+" ⇔"})} ）</span>`).join("");
+ const g=csBlank(E,"III3",{t:"set",acc:[grp.ans],pts:1,model:grp.ans.split("").join(" "),lbl:"gruppo"});
+ E.secs.push({n:"III",it:"① Scrivi i contrari in kanji. ② Raggruppate i tre kanji che in base al loro significato possono essere collegati.",html:`<div class="cs-sub">III - ① Scrivi i contrari in Kanji.</div><div class="cs-grid">${p}</div><div class="cs-sub">III - ② Raggruppate i tre kanji che in base al loro significato possono essere collegati.</div><div class="cs-box cs-kbox">${grp.box.map(c=>`<span class="${grp.ex.includes(c)?"cs-used":""}">${c}</span>`).join("")}</div><div class="cs-line">例：（ ${grp.ex.split("").join("　")} ）</div><div class="cs-line">（ ${g} ）</div>`})}
+function csBox(words,used){return`<div class="cs-box">${words.map(w=>`<span class="${used.includes(w)?"cs-used":""}">${w.split("/")[0]}</span>`).join("")}</div>`}
+function csAddIV(E,ex,items,box){const L=items.map((it,i)=>`<div class="cs-line">${i+1}）${it.s.replace("（　）","（ "+csBlank(E,"IV"+(i+1),{t:"ex",acc:[it.a],self:1,model:it.a,lbl:"IV "+(i+1)})+" ）")}</div>`).join("");
+ E.secs.push({n:"IV",it:"Completa con le parole del riquadro (ciascuna parola può essere utilizzata una sola volta).",html:csBox(box,[ex.a])+`<div class="cs-line cs-exl">例）${ex.s.replace("（　）","（ "+ex.a+" ）")}</div>`+L})}
+function csAddV(E,ex,items,box){const L=items.map((it,i)=>`<div class="cs-line">${i+1}）${it.s.replace("（　）","（ "+csBlank(E,"V"+(i+1),{t:"ex",acc:it.a,self:1,model:it.a[0],lbl:"V "+(i+1)+" ("+it.w+")"})+" ）")}</div>`).join("");
+ E.secs.push({n:"V",it:"Scegli l’aggettivo dal riquadro e mettilo nella forma giusta (ciascuna parola può essere utilizzata una sola volta).",html:csBox(box,[ex.w])+`<div class="cs-line cs-exl">例）${ex.s.replace("（　）","（ "+ex.a[0]+" ）")}</div>`+L})}
+function csAddVI(E,items){const L=items.map((it,i)=>{const id="VI"+(i+1),b=csBlank(E,id,{t:"re",re:it.re,self:1,model:it.m.join(" / "),g:it.g,lbl:"VI "+(i+1)}),put=s=>s.replace("（　）","（ "+b+" ）");return`<div class="cs-dl"><div>${i+1}）A：${put(it.a)}</div><div class="cs-b">B：${it.a.includes("（　）")?it.b:put(it.b)}</div></div>`}).join("");
+ E.secs.push({n:"VI",it:"Completa il dialogo con la forma giusta.",html:`<div class="cs-line cs-exl">例）A：すみません。イタリアの 方ですか。　B：はい、（ イタリア人です ）。</div>`+L})}
+function csAddVII(E,sents){let k=0;const L=sents.map((s,i)=>`<div class="cs-line">${i+1}）`+s.replace(/\[([^\]]+)\]/g,(m,p)=>{k++;return"（ "+csBlank(E,"VII"+k,{t:"p",acc:p.split("/"),pts:.5,model:p,lbl:"VII spazio "+k})+" ）"})+"</div>").join("");
+ E.secs.push({n:"VII",it:"Inserisci le particelle. Se non serve nessuna particella scrivi ×.",html:`<div class="cs-line cs-exl">例）明日（ × ）大学（ に ）行きます。試験（ は ）九時（ から ）です。</div>`+L})}
+function csAddVIII(E,ex,items,box){const L=items.map((it,i)=>`<div class="cs-dl"><div>${i+1}）A：${it.q.replace("（　）","（ "+csBlank(E,"VIII"+(i+1),{t:"ex",acc:it.a.split("/"),model:it.a.split("/")[0],lbl:"VIII "+(i+1)})+" ）")}</div><div class="cs-b">B：${it.b}</div></div>`).join("");
+ E.secs.push({n:"VIII",it:"Completa con le parole interrogative del riquadro (ciascuna parola può essere utilizzata una sola volta).",html:csBox(box,[ex.a])+`<div class="cs-line cs-exl">例）A：${ex.q.replace("（　）","（ "+ex.a.split("/")[0]+" ）")}　—B：${ex.b}</div>`+L})}
+function csKanaVar(acc,box){const out=new Set(acc);acc.forEach(a=>box.forEach(([w,r])=>{const kp=(w.match(/^[一-龯々]+/)||[""])[0];if(!kp)return;const kr=r.slice(0,r.length-(w.length-kp.length));if(a.startsWith(kp))out.add(kr+a.slice(kp.length))}));return[...out]}
+function csAddIX(E,d){let k=0;const exW=d.box[0][0];const L=d.lines.map(l=>l.replace(/（([^）]+)）/g,(m,a)=>{if(a.startsWith("例:"))return`（ <span class="cs-exa">${a.slice(2)}</span> ）`;k++;const acc=csKanaVar(a.split("/"),d.box);return"（ "+csBlank(E,"IX"+k,{t:"ex",acc,self:1,model:a.split("/")[0],lbl:"IX "+CS_CIRC[k-1]})+" ）"})).map(l=>`<div class="cs-line">${l}</div>`).join("");
+ E.secs.push({n:"IX",it:"Scegli la parola dal riquadro e mettila nella forma giusta nel ( ) (ciascuna parola può essere utilizzata una sola volta).",html:csBox(d.box.map(b=>b[0]),[exW])+L})}
+function csCal(y,m,today){const first=new Date(y,m-1,1).getDay(),n=new Date(y,m,0).getDate();let cells=[];for(let i=0;i<first;i++)cells.push("");for(let d=1;d<=n;d++)cells.push(d);while(cells.length%7)cells.push("");let rows="";for(let i=0;i<cells.length;i+=7)rows+="<tr>"+cells.slice(i,i+7).map(d=>`<td class="${d===today?"cs-today":""}">${d}</td>`).join("")+"</tr>";
+ return`<div class="cs-cal"><div class="cs-cal-h">${CS_MIT[m-1]} ${y}</div><table><tr>${["SUN","MON","TUE","WED","THU","FRI","SAT"].map(x=>`<th>${x}</th>`).join("")}</tr>${rows}</table><div class="cs-cal-n">◯ = 今日</div></div>`}
+function csAddX(E,date,pics){const d1=date.y?new Date(date.y,date.m-1,date.d+date.off):null,ans=CS_M[d1.getMonth()]+CS_D[d1.getDate()];
+ const b1=csBlank(E,"X1",{t:"date",acc:[ans],pts:1.5,model:ans,lbl:"X 1"});
+ let h=`<div class="cs-pic"><div>${csCal(date.y,date.m,date.d)}</div><div><div>1）A：誕生日は いつですか。</div><div class="cs-b">B：（ ${b1} ）です。</div><div class="cs-b">　　${date.off===1?"明日":"あさって"}です。</div><div class="mu">(Scrivete per esteso utilizzando solo hiragana)</div></div></div>`;
+ pics.forEach((p,i)=>{const b=csBlank(E,"X"+(i+2),{t:"re",re:p.re,pts:1.5,self:1,model:p.m.join(" / "),lbl:"X "+(i+2)});h+=`<div class="cs-pic"><div class="cs-emo" title="${p.d}">${p.e}<div class="mu">${p.d}</div></div><div>${p.lines.map((l,j)=>`<div class="${j?"cs-b":""}">${j?"":(i+2)+"）"}${l.replace("（　）","（ "+b+" ）")}</div>`).join("")}</div></div>`});
+ E.secs.push({n:"X",it:"Metti le parole nel ( ) e completa la conversazione.",jp:"（　）にことばをいれて、かいわをかんせいしなさい。",html:h})}
+function csAddXI(E,ex,items,r){const show=(it,perm)=>perm.map((ci,j)=>CS_CIRC[j]+it.c[ci]).join("　");
+ const exPerm=ex.p||csShuf([0,1,2,3],r),exAns=[0,1,2,3].map(ci=>exPerm.indexOf(ci));
+ let h=`<div class="cs-line cs-exl">例）${ex.pre}${exAns.map(j=>`【 ${CS_CIRC[j]} 】`).join("")}${ex.post}　　${show(ex,exPerm)}</div>`;
+ items.forEach((it,i)=>{const perm=it.p||csShuf([0,1,2,3],r),toAns=o=>o.map(ci=>perm.indexOf(ci)).join(""),acc=[toAns([0,1,2,3]),...(it.alt||[]).map(toAns)];
+  const id="XI"+(i+1);csBlank(E,id,{t:"ord",acc,model:acc[0].split("").map(x=>CS_CIRC[+x]).join(" "),full:it.pre+it.c.join("")+it.post,lbl:"XI "+(i+1)});
+  h+=`<div class="cs-line">${i+1}）${it.pre}${[0,1,2,3].map(j=>`【 {{${id}#${j}}} 】`).join("")}${it.post}</div><div class="cs-line cs-opts">${show(it,perm)}</div>`});
+ E.secs.push({n:"XI",it:"Metti le parole ①-④ in 【 】 e componi la frase giusta.",html:h})}
+function csAddXII(E,m){let h=`<div class="cs-mail"><div class="cs-mail-h">To: ${m.to}@XXXX.it<br>件名：<b>${m.subj}</b></div><div class="cs-mail-b">${m.text.replace(/\n/g,"<br>")}</div></div><div class="cs-line cs-exl">例）${m.ex[0]}　—　${m.ex[1]}</div>`;
+ m.qs.forEach((q,i)=>{h+=`<div class="cs-line">${i+1}）${q[0]}</div><div class="cs-line">${csBlank(E,"XII"+(i+1),{t:"kw",kw:q[1],pts:1.5,self:1,model:q[2],lbl:"XII "+(i+1)})}</div>`});
+ E.secs.push({n:"XII",it:"Leggi la mail e rispondi in giapponese.",html:h});
+ const c=m.comp;csBlank(E,"XIII",{t:"comp",pts:10,chk:c.chk,model:c.model,lbl:"XIII"});
+ E.secs.push({n:"XIII",it:c.it,jp:`作文：あなたは ${c.me}さんです。${m.from}さんに へんじの メールを 書いてください。`,html:`<div class="cs-line">{{XIII}}</div>`})}
+// ---- compito originale (1 settembre 2025) ----
+function csOriginal(){const E=csNew("Esame scritto di lingua e traduzione giapponese","Compito originale · sessione autunnale · 1° settembre 2025");E.id="orig";
+ csAddI(E,[CSB.read[0],"{読書|どくしょ}が{好き|すき}です。よく本を{買います|かいます}。"]);
+ csAddII(E,[CSB.write[0],CSB.write[1]]);
+ csAddIII(E,[["出ます","入ります"],["右","左"]],{box:"夏七土百秋空足赤九春病".split(""),ex:"百七九",ans:"夏秋春"});
+ const W=a=>CSB.word.find(x=>x.a===a);csAddIV(E,W("日本人"),[W("回"),W("覚えます"),W("悪い")],["日本人","習います","覚えます","回","外食","重い","時","悪い"]);
+ const A=s=>CSB.adj.find(x=>x.s.startsWith(s));csAddV(E,A("さくら"),[A("このジュース"),A("昨日はあまり（"),A("黒澤"),A("この花")],["高い","冷たい","有名","暑い","親切","きれい"]);
+ csAddVI(E,CSB.dia.slice(0,5));
+ csAddVII(E,CSB.part.slice(0,2));
+ const Q=a=>CSB.qw.find(x=>x.a===a);csAddVIII(E,Q("何を"),[Q("どこ"),Q("何が"),Q("どこで"),Q("どちらが")],["何を","どこ","どこで","何が","どちらが","どんな","いつが","いくつ"]);
+ csAddIX(E,CSB.vb[0]);
+ csAddX(E,{y:2025,m:9,d:1,off:1},CSB.pic.slice(0,3));
+ const OP=[[3,0,2,1],[1,0,3,2],[2,0,3,1],[3,1,2,0]];csAddXI(E,Object.assign({},CSB.ord[0],{p:OP[0]}),CSB.ord.slice(1,4).map((o,i)=>Object.assign({},o,{p:OP[i+1]})),csRng(20250901));
+ csAddXII(E,CSB.mail[0]);return E}
+// ---- compito generato (stesso schema, altre frasi) ----
+function csGenerate(seed){const r=csRng(seed),E=csNew("Esame scritto di lingua e traduzione giapponese","Compito di esercitazione n. "+seed);E.id=seed;
+ csAddI(E,csSample(CSB.read.slice(2),2,r));
+ csAddII(E,csSample(CSB.write.slice(2),2,r));
+ const pairs=csSample(CSB.opp.slice(2),2,r).map(p=>{if(r()<.5||p[1].includes("/"))return p;return[p[1],p[0]]});
+ // gruppi di kanji: esempio + gruppo da trovare + 5 distrattori (al massimo 2 per categoria)
+ const cats=csSample(CSB.cat,2,r),pickK=c=>csSample(c[1].split(""),3,r).join(""),exG=pickK(cats[0]),tgG=pickK(cats[1]),inCat=k=>CSB.cat.filter(c=>c[1].includes(k)).map(c=>c[0]);
+ const used=new Set([...exG,...tgG]),cnt={},dis=[];for(const k of csShuf(CSB.cat.flatMap(c=>c[1].split("")),r)){if(dis.length>=5)break;if(used.has(k))continue;const cs=inCat(k);if(cs.some(c=>c===cats[0][0]||c===cats[1][0]))continue;if(cs.some(c=>(cnt[c]||0)>=2))continue;cs.forEach(c=>cnt[c]=(cnt[c]||0)+1);used.add(k);dis.push(k)}
+ csAddIII(E,pairs,{box:csShuf([...exG,...tgG,...dis],r),ex:exG,ans:tgG});
+ // IV
+ { const pool=csShuf(CSB.word,r),ch=[];for(const it of pool){if(ch.length>=4)break;if(ch.some(c=>c.a===it.a||c.x.includes(it.a)||it.x.includes(c.a)))continue;ch.push(it)}
+   const bad=new Set(ch.flatMap(c=>[c.a,...c.x])),dist=csShuf(CSB.word.filter(w=>!bad.has(w.a)&&!w.x.some(z=>ch.some(c=>c.a===z))),r).slice(0,4).map(w=>w.a);
+   csAddIV(E,ch[0],ch.slice(1),csShuf([...ch.map(c=>c.a),...dist],r)) }
+ // V
+ { const pool=csShuf(CSB.adj.filter(a=>a.x!=="*"),r),ch=[];for(const it of pool){if(ch.length>=5)break;if(ch.some(c=>c.w===it.w||c.x.includes(it.w)||it.x.includes(c.w)))continue;ch.push(it)}for(const it of pool){if(ch.length>=5)break;if(!ch.includes(it)&&!ch.some(c=>c.w===it.w))ch.push(it)}
+   const bad=new Set(ch.flatMap(c=>[c.w,...(c.x||[])])),dist=csShuf([...new Set(CSB.adj.map(a=>a.w))].filter(w=>!bad.has(w)),r).slice(0,1);
+   csAddV(E,ch[0],ch.slice(1),csShuf([...ch.map(c=>c.w),...dist],r)) }
+ csAddVI(E,csSample(CSB.dia.slice(5),5,r));
+ csAddVII(E,csSample(CSB.part.slice(2),2,r));
+ { const pool=csShuf(CSB.qw,r),ch=[];for(const it of pool){if(ch.length>=5)break;if(ch.some(c=>c.a===it.a))continue;ch.push(it)}const dist=csShuf(CSB.qw.filter(q=>!ch.some(c=>c.a===q.a)),r).slice(0,3).map(q=>q.a);csAddVIII(E,ch[0],ch.slice(1),csShuf([...ch.map(c=>c.a),...dist],r)) }
+ csAddIX(E,CSB.vb[1+Math.floor(r()*(CSB.vb.length-1))]);
+ { const y=2025+Math.floor(r()*3),m=1+Math.floor(r()*12),last=new Date(y,m,0).getDate(),off=r()<.6?1:2,d=1+Math.floor(r()*(last-off));csAddX(E,{y,m,d,off},csSample(CSB.pic.slice(3),3,r).map(p=>p)) }
+ { const it=csSample(CSB.ord.slice(4),4,r);csAddXI(E,it[0],it.slice(1),r) }
+ csAddXII(E,CSB.mail[1+Math.floor(r()*(CSB.mail.length-1))]);return E}
+// ---- stato, correzione, punteggio ----
+function csState(){S.cs=S.cs||{cur:null,hist:[]};return S.cs}
+function csExam(id){return id==="orig"?csOriginal():csGenerate(+id)}
+function csCheck(b,v){if(b.t==="comp")return null;if(b.t==="ord"){return b.acc.includes(String(v||""))}
+ if(v==null||csNz(v)==="")return false;
+ if(b.t==="ex")return b.acc.some(a=>csNz(a)===csNz(v));
+ if(b.t==="p")return b.acc.some(a=>csNzP(a)===csNzP(v));
+ if(b.t==="date"){const s=csNz(v).replace(/です$/,"");return b.acc.some(a=>a===s)}
+ if(b.t==="set"){const s=[...csNz(v)].filter(c=>!/[,、・]/.test(c));return s.length===3&&new Set(s).size===3&&[...b.acc[0]].every(c=>s.includes(c))}
+ if(b.t==="re")return new RegExp(b.re).test(csNz(v).replace(/^(B|Ｂ)：?/,""));
+ if(b.t==="kw"){const s=csNz(v);return b.kw.every(g=>g.some(k=>s.includes(csNz(k))))}
+ return false}
+function csScore(E,st){const per={};let tot=0,max=0;E.secs.forEach(s=>per[s.n]={pt:0,max:0});
+ for(const [id,b] of Object.entries(E.B)){const sec=E.secs.find(s=>s.html.includes("{{"+id+"}}")||s.html.includes("{{"+id+"#"))?.n||"?";
+  let pt=0;if(b.t==="comp"){const ck=st.chk||{};pt=b.chk.reduce((a,_,i)=>a+(ck[i]?2:0),0)}else{const ok=csCheck(b,st.ans[id])||!!(st.ov||{})[id];pt=ok?b.pts:0}
+  if(!per[sec])per[sec]={pt:0,max:0};per[sec].pt+=pt;per[sec].max+=b.pts;tot+=pt;max+=b.pts}
+ return{tot,max,per,voto:Math.round(tot/max*30*10)/10}}
+// ---- interfaccia ----
+let CS_E=null,CS_TICK=null;
+function csInput(E,st,id,part){const b=E.B[id],done=st.done;
+ if(b.t==="ord"){const cur=String(st.ans[id]||"");const v=cur[part]!==undefined&&cur[part]!=="_"?cur[part]:"";return`<select class="cs-sel ${done?(csCheck(b,st.ans[id])||st.ov?.[id]?"ok":"ko"):""}" ${done?"disabled":""} onchange="csSetOrd('${id}',${part},this.value)"><option value=""></option>${[0,1,2,3].map(j=>`<option value="${j}" ${v===String(j)?"selected":""}>${CS_CIRC[j]}</option>`).join("")}</select>`}
+ if(b.t==="kw"||b.t==="comp"){const big=b.t==="comp";return`<textarea class="cs-ta ${big?"cs-big":""} ${done&&!big?(csCheck(b,st.ans[id])||st.ov?.[id]?"ok":"ko"):""}" ${done?"readonly":""} rows="${big?8:2}" lang="ja" oninput="csSet('${id}',this.value)" placeholder="${big?"Scrivi qui la tua mail in giapponese…":""}">${esc(st.ans[id]||"")}</textarea>`}
+ const ok=done?(csCheck(b,st.ans[id])||!!st.ov?.[id]):null,w=b.t==="p"?"cs-sm":b.t==="date"||b.t==="re"?"cs-lg":"";
+ return`<input class="cs-in ${w} ${done?(ok?"ok":"ko"):""}" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" ${done?"readonly":""} value="${esc(st.ans[id]||"")}" oninput="csSet('${id}',this.value)">`}
+function csSet(id,v){const st=csState().cur;if(!st||st.done)return;st.ans[id]=v;clearTimeout(csSet.t);csSet.t=setTimeout(()=>{try{save()}catch(e){}},400)}
+function csSetOrd(id,part,v){const st=csState().cur;if(!st||st.done)return;let a=(st.ans[id]||"____").split("");while(a.length<4)a.push("_");a[part]=v===""?"_":v;st.ans[id]=a.join("");try{save()}catch(e){}}
+function csFix(E,st,id){const b=E.B[id];if(!st.done||b.t==="comp")return"";const ok=csCheck(b,st.ans[id]),ov=!!st.ov?.[id];if(ok)return"";
+ return`<div class="cs-fix ${ov?"cs-fix-ov":""}"><b>${b.lbl}</b> · soluzione: <span class="jp">${esc(b.model)}</span>${b.full?` <span class="mu">(${esc(b.full)})</span>`:""}${b.g?` <span class="mu">· ${esc(b.g)}</span>`:""}${b.self&&(st.ans[id]||"").trim()?` <button class="btn tool" onclick="csOv('${id}')">${ov?"Annulla: era sbagliata":"La mia risposta è giusta"}</button>`:""}</div>`}
+function csOv(id){const st=csState().cur;st.ov=st.ov||{};st.ov[id]=!st.ov[id];csFinish(true)}
+function csChk(i,v){const st=csState().cur;st.chk=st.chk||{};st.chk[i]=v;csFinish(true)}
+function csRenderSec(E,st,s){let h=s.html.replace(/\{\{([A-Z]+\d*)(?:#(\d))?\}\}/g,(m,id,part)=>csInput(E,st,id,part===undefined?0:+part));
+ let fixes="";if(st.done){Object.keys(E.B).filter(id=>s.html.includes("{{"+id+"}}")||s.html.includes("{{"+id+"#")).forEach(id=>fixes+=csFix(E,st,id));
+  if(s.n==="XIII"){const b=E.B.XIII,ck=st.chk||{};fixes+=`<div class="cs-comp"><b>Autovalutazione (2 punti per voce)</b>${b.chk.map((c,i)=>`<label class="cs-ck"><input type="checkbox" ${ck[i]?"checked":""} onchange="csChk(${i},this.checked)"> ${c}</label>`).join("")}<div class="cs-model"><b>Esempio di risposta</b><div class="jp">${esc(b.model)}</div></div></div>`}}
+ const sc=st.done?csScore(E,st).per[s.n]:null;
+ return`<section class="cs-sec"><div class="cs-sh"><span class="cs-rn">${s.n}.</span> ${s.jp?`<span class="jp">${s.jp}</span> `:""}<span class="cs-it">${s.it}</span>${sc?`<span class="cs-pt">${fmtPt(sc.pt)} / ${fmtPt(sc.max)}</span>`:""}</div>${s.ex?`<div class="cs-line cs-exl">${s.ex}</div>`:""}<div class="jp cs-body">${h}</div>${fixes}</section>`}
+function fmtPt(x){return(Math.round(x*10)/10).toString().replace(".",",")}
+function csView(){clearInterval(CS_TICK);const st=csState(),cur=st.cur;if(cur&&cur.open){csOpen();return}
+ const hist=(st.hist||[]).slice(-12).reverse();
+ el(`<div class="ex-head"><div><div class="ex-title">Compito scritto</div><div class="ex-sub">Lo stesso schema dell’esame scritto di Lingua e traduzione giapponese (1° anno): 13 esercizi, correzione alla consegna e voto in trentesimi</div></div></div>
+ ${cur&&!cur.done?`<div class="g cs-resume"><b>Compito in corso</b><div class="mu">${cur.id==="orig"?"Compito originale":"Compito n. "+cur.id} · iniziato ${new Date(cur.t0).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</div><div class="row"><button class="btn ok" onclick="csState().cur.open=true;csOpen()">Riprendi →</button><button class="btn" onclick="if(confirm('Abbandonare il compito in corso?')){csState().cur=null;save();csView()}">Abbandona</button></div></div>`:""}
+ <div class="cs-choice">
+  <div class="g"><b>Compito originale</b><div class="mu">Sessione autunnale, 1° settembre 2025: esattamente gli esercizi della prova.</div><button class="btn ok" style="width:100%;margin-top:10px" onclick="csStart('orig')">Inizia il compito originale</button></div>
+  <div class="g"><b>Nuovo compito</b><div class="mu">Un compito diverso ogni volta, con gli stessi 13 esercizi, lo stesso stile e la stessa difficoltà, su tutto il volume 1.</div><button class="btn ok" style="width:100%;margin-top:10px" onclick="csStart(1000+Math.floor(Math.random()*899000))">Genera un nuovo compito</button></div>
+ </div>
+ <div class="g"><b>Come funziona</b><div class="mu">Scrivi le risposte con la tastiera giapponese. Le risposte si salvano mentre scrivi: puoi uscire e riprendere. Alla consegna ogni risposta viene corretta e vedi la soluzione. Per le risposte libere (dialoghi, immagini, lettura) puoi segnare come giusta una tua risposta diversa dal modello; la composizione finale la valuti tu con una lista di controllo. Sufficienza: 18/30.</div></div>
+ ${hist.length?`<div class="g"><b>Compiti svolti</b><table class="unit-table cs-hist"><tr><th>Data</th><th>Compito</th><th>Punti</th><th>Voto</th><th></th></tr>${hist.map(h=>`<tr><td>${new Date(h.t).toLocaleDateString("it-IT",{day:"numeric",month:"short"})}</td><td>${h.id==="orig"?"Originale":"n. "+h.id}</td><td>${fmtPt(h.tot)}/${fmtPt(h.max)}</td><td class="${h.voto>=18?"cs-pass":"cs-fail"}">${fmtPt(h.voto)}/30</td><td><button class="btn tool" onclick="csStart('${h.id}')">Rifai</button></td></tr>`).join("")}</table></div>`:""}`)}
+function csStart(id){const st=csState();if(st.cur&&!st.cur.done&&Object.keys(st.cur.ans||{}).length&&!confirm("C’è un compito in corso: vuoi abbandonarlo e iniziarne un altro?"))return;st.cur={id:String(id),ans:{},ov:{},chk:{},done:false,open:true,t0:Date.now()};try{save()}catch(e){}csOpen()}
+function csOpen(){const st=csState().cur;CS_E=csExam(st.id);const E=CS_E;clearInterval(CS_TICK);
+ const res=st.done?csScore(E,st):null;
+ el(`<div class="cs-paper">
+  <div class="cs-top"><button class="btn tool" onclick="csState().cur.open=false;save();csView()">← Compiti</button><span class="cs-timer" id="csT"></span></div>
+  <table class="cs-hdr"><tr><td>A.A.</td><td>${st.id==="orig"?"2024-2025":"esercitazione"}</td><td>SESSIONE</td><td>${st.id==="orig"?"Autunnale":"—"}</td><td>ANNO</td><td>CFU</td></tr><tr><td colspan="4"><b>ESAME SCRITTO DI LINGUA E TRADUZIONE GIAPPONESE</b><div class="mu">${E.sub}</div></td><td>1</td><td>12</td></tr></table>
+  ${res?`<div class="cs-res ${res.voto>=18?"cs-pass":"cs-fail"}"><div class="cs-big-v">${fmtPt(res.voto)}/30</div><div>${fmtPt(res.tot)} punti su ${fmtPt(res.max)} · ${res.voto>=18?"Superato":"Non superato"}</div><div class="cs-per">${E.secs.map(s=>`<span>${s.n} <b>${fmtPt(res.per[s.n].pt)}</b>/${fmtPt(res.per[s.n].max)}</span>`).join("")}</div><div class="mu">Sotto ogni esercizio trovi le soluzioni. Ricordati di valutare la composizione (XIII) con la lista di controllo.</div></div>`:""}
+  ${E.secs.map(s=>csRenderSec(E,st,s)).join("")}
+  ${st.done?`<div class="row"><button class="btn" onclick="csState().cur.open=false;save();csView()">Torna ai compiti</button><button class="btn ok" onclick="csStart(1000+Math.floor(Math.random()*899000))">Nuovo compito</button></div>`:`<button class="btn ok" style="width:100%;padding:14px;margin-top:10px" onclick="if(confirm('Consegnare il compito? Dopo non potrai più modificare le risposte.'))csFinish()">Consegna e correggi</button>`}
+ </div>`);
+ const tick=()=>{const t=$("csT");if(!t){clearInterval(CS_TICK);return}const s=Math.floor(((st.done?st.t1:Date.now())-st.t0)/1000);t.textContent="⏱ "+Math.floor(s/3600)+":"+String(Math.floor(s/60)%60).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};tick();if(!st.done)CS_TICK=setInterval(tick,1000)}
+function csFinish(re){const S2=csState(),st=S2.cur;if(!re){st.done=true;st.t1=Date.now()}const E=CS_E||csExam(st.id),r=csScore(E,st);
+ const h={id:st.id,t:st.t0,tot:r.tot,max:r.max,voto:r.voto};S2.hist=S2.hist||[];const i=S2.hist.findIndex(x=>x.t===st.t0);if(i>=0)S2.hist[i]=h;else S2.hist.push(h);S2.hist=S2.hist.slice(-50);
+ try{save()}catch(e){}const y=window.scrollY;csOpen();if(re)window.scrollTo(0,y);else window.scrollTo(0,0)}
+// navigazione: sotto-scheda della Simulazione
+NAV_PARENT.cs="si";
+const _goCS=go;go=function(t){if(t==="cs"){if(typeof EXAM!=="undefined"&&EXAM.on&&!EXAM.done&&!confirm("C’è una simulazione d’esame in corso. Vuoi lasciarla?"))return;cur="cs";flip=false;nav();window.scrollTo(0,0);csView();subBar();return}clearInterval(CS_TICK);_goCS(t)};
+const _subBarCS=subBar;subBar=function(){_subBarCS();if(cur==="si"||cur==="cs"){const s=$("sub");s.innerHTML=`<div class="seg subseg">${[["si","Simulazione a quiz"],["cs","Compito scritto"]].map(([id,l])=>`<button class="btn ${cur===id?"on":""}" onclick="go('${id}')">${l}</button>`).join("")}</div>`;s.hidden=false}};
 
 // @@MOD_END@@
 nav();side();go("ho");
