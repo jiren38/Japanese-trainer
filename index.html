@@ -3576,7 +3576,10 @@ function sbFill(tpl,unit){const vals={},used=new Set(),slotRe=/\{([A-Z]+)(\d?)(?
 // analizza la frase: proposizioni → blocchi → parole
 function sbParse(jp){const clauses=[[]];jp.split(" / ").forEach(ph=>{const toks=ph.trim().split(/\s+/).filter(Boolean).map(t=>{if(t[0]==="_"){let body=t.slice(1),suf="";const m=body.match(/[、。]+$/);if(m){suf=m[0];body=body.slice(0,-suf.length)}const alts=body.split("/");return{p:true,alts,suf,text:alts[0]+suf}}return{p:false,text:t}});clauses[clauses.length-1].push(toks);if(/、$/.test(toks[toks.length-1].text))clauses.push([])});return clauses.filter(c=>c.length)}
 function sbPerms(a){if(a.length<=1)return[a];const out=[];a.forEach((x,i)=>sbPerms(a.filter((_,j)=>j!==i)).forEach(p=>out.push([x,...p])));return out}
-function sbOrders(clauses){let res=[""];for(const c of clauses){const mov=c.slice(0,-1),last=c[c.length-1],ps=mov.length<=4?sbPerms(mov):[mov],strs=ps.map(p=>[...p,last].flat().map(t=>t.text).join(""));const next=[];res.forEach(r=>strs.forEach(s=>next.push(r+s)));res=[...new Set(next)].slice(0,200)}return res}
+function sbOrders(clauses){let res=[""];for(const c of clauses){const mov=c.slice(0,-1),last=c[c.length-1],ps=mov.length<=4?sbPerms(mov):[mov],strs=ps.map(p=>[...p,last].flat().map(t=>t.text).join(""));const next=[];res.forEach(r=>strs.forEach(s=>next.push(r+s)));res=[...new Set(next)].slice(0,200)}
+ // elenchi: in "A とか B とか", "A や B", "A と B" l'ordine dei due nomi è libero
+ clauses.flat().forEach(ph=>{for(let i=1;i+1<ph.length;i++){const p=ph[i],a=ph[i-1],b=ph[i+1];if(!p.p||a.p||b.p||!p.alts.some(x=>x==="とか"||x==="や"||x==="と")||/^同じ/.test(b.text))continue;const from=a.text+p.text+b.text,to=b.text+p.text+a.text;res=res.concat(res.filter(s=>s.includes(from)).map(s=>s.replace(from,to)))}});
+ res=res.slice(0,400);return [...new Set(res.concat(res.map(s=>s.replace(/[、。，．,.\s　]/g,""))))]}
 function sbLine(clauses,blankIdx){let i=-1;return clauses.flat(2).map(t=>{if(!t.p)return t.text;i++;return blankIdx===undefined||blankIdx===i?"（　）"+t.suf:t.text}).join("")+"。"}
 function sbCombos(parts){let res=[[]];parts.forEach(p=>{const n=[];res.forEach(r=>p.alts.forEach(a=>n.push([...r,a])));res=n.slice(0,64)});return res.map(r=>r.join("・"))}
 let SB_BATCH=new Set(),SB_PROBE=false;
